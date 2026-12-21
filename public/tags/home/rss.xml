@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Home - Tags: home</title>
-    <link>http://127.0.0.1:3000/tags/home/</link>
+    <link>http://127.0.0.1:3001/tags/home/</link>
     <description>Site and blog of Mike Belanger</description>
-    <atom:link href="http://127.0.0.1:3000/tags/home/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://127.0.0.1:3001/tags/home/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hi, I&apos;m Mike</title>
-      <link>http://127.0.0.1:3000/</link>
-      <guid>http://127.0.0.1:3000/</guid>
+      <link>http://127.0.0.1:3001/</link>
+      <guid>http://127.0.0.1:3001/</guid>
       <description>Mike Belanger — Full-stack developer based in Ottawa, Canada.</description>
       <content:encoded><![CDATA[
 <section id="greeting">
-    <img id="mike" src="http://127.0.0.1:3000/img/md_mikeb.jpg" alt="me"></img>
+    <img id="mike" src="http://127.0.0.1:3001/img/md_mikeb.jpg" alt="me"></img>
 <section>
     <h2>Hi, I'm Mike</h2>
     <p>I'm a cognitive scientist turned software developer. I have 8 years of experience building systems that measure things well.</p>
@@ -113,8 +113,8 @@
     </item>
     <item>
       <title>Blog posts</title>
-      <link>http://127.0.0.1:3000/posts/</link>
-      <guid>http://127.0.0.1:3000/posts/</guid>
+      <link>http://127.0.0.1:3001/posts/</link>
+      <guid>http://127.0.0.1:3001/posts/</guid>
       <description>Mike Belanger — Full-stack developer based in Ottawa, Canada.</description>
       <category>home</category>
       <category>pages</category>

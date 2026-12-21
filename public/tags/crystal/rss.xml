@@ -2,13 +2,64 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Home - Tags: crystal</title>
-    <link>http://127.0.0.1:3000/tags/crystal/</link>
+    <link>http://127.0.0.1:3001/tags/crystal/</link>
     <description>Site and blog of Mike Belanger</description>
-    <atom:link href="http://127.0.0.1:3000/tags/crystal/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://127.0.0.1:3001/tags/crystal/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>On the Island of Misfit (toy) SaaS Projects</title>
+      <link>http://127.0.0.1:3001/blog/island_of_abandonned_saas/</link>
+      <guid>http://127.0.0.1:3001/blog/island_of_abandonned_saas/</guid>
+      <description>With everyone writing SaaS now, I thought I&apos;d share tips for keeping SaaS alive</description>
+      <content:encoded><![CDATA[<p><img src="http://127.0.0.1:3001/img/IslandOfMisfitToys.webp" alt="Misfit Toys" /></p>
+<p>Christmas is nearly here, and I've been reflecting on what's gone on over the past year. As I often do, I reflect even more, and I start thinking about what I've done, learned, and failed at as a software developer.</p>
+<p>Most of the projects I start, I abandon. Very few projects I've made are either being used/consumed right now. I used to be ashamed of this, but I've come to realize it's neither good nor bad. Like so many things, it depends on what it leads to. That abandonment can lead to anything ranging from more time to focus on the Next Great Thing, all the way to losing confidence in oneself due to admission of failing.</p>
+<p>Of course, everyone wants to shoot for abandoning <em>nothing</em>, and finding a home for everything. Much like the misfit toys in <a href="https://www.youtube.com/watch?v=lXhArlbBQ2k">Rankin and Bass's christmas special</a>, trying to find a &quot;home&quot; for a misfit toy (your SaaS) is well-intentioned.  But ensuring every single SaaS attempt has a &quot;home&quot; is unrealistic. I'd argue that abandoning a certain amount of one's own work is a natural part of the creative process. Preventing the creation of any misfits can lead to either analysis paralysis, or not making anything at all.</p>
+<p>Why am I reminded of these abandoned projects? Because everyone is now vibe-coding their own SaaS, and at a much higher pace than I did, learning when/how to in wayback-time of pre-ChatGPT. While <a href="https://soladipupo.substack.com/p/the-vibe-coding-graveyard-what-happens#:~:text=Six%20to%20twelve,appears%20to%20work.">many are concerned with the security implications of doing it this way</a>, other studies indicate a high risk of abandonment. <a href="https://shipsquad.ai/blog/vibe-coding-graveyard">This one suggests only 3.4% of vibe-coded apps are being used after 1 year, but don't disclose how they determine if a project is considered &quot;abandoned&quot;</a>. <a href="https://www.xda-developers.com/most-of-flathubs-ai-generated-apps-were-abandoned-within-months-study-finds/?via=dailydev">Another study</a> has a stricter criterion for abandoned projects, but its perhaps too strict, and marks a project as abandoned if there's no major updates after just 3 months.</p>
+<p>I can't help but think these studies are rooted in a more general, anti-AI zeitgeist. LLM disrupted the traditional &quot;moat&quot; of SaaS, along with the professionals who built them. It's only natural that there will be some pushback against this disruption. Personally,  I think LLMs have leveled the playing field for SaaS creation, and along with that, could facilitate a move away from bigger cloud providers and let's say, &quot;Big SaaS&quot;. Admittedly, I have some bias here - I'm very concerned about the increasing concentration of our society into a handful of cloud providers, and within that, a small number of SaaS providers. Anything that can put &quot;regular&quot; users back in the drivers seat is a move in the right direction.</p>
+<p>With all that said, here are some things I've done to fill my hard-drive full of misfit toys:</p>
+<section class="listicle"><h4>1. They rely on a vast, yet highly specific supply-chain</h4>
+<p><img src="http://127.0.0.1:3001/img/node-modules.jpg" alt="Node modules" />
+<img src="http://127.0.0.1:3001/img/python_environment.webp" alt="Python dependencies" /></p>
+<p>If I try and <code>git clone</code> one of my many projects on <a href="https://github.com/mikebelanger?tab=repositories">my github</a>, I suspect most wouldn't run. At least, they wouldn't run without some troubleshooting.  After doing an <code>[npm/pip/cargo/shards] install</code> , I'd almost certainly be greeted with a strange errors about using the wrong-module-version-blah-blah-blah. Now, part of this is on me for not maintaining it, part of this is on the ecosystem for moving out of sync with each-other.</p>
+<p>The root of this issue is what is called &quot;supply-chain&quot;. In our context, that means code that your software references to build it's code. Most devs call them <code>dependencies</code>. I'd argue the higher amount of dependencies in a project can lead to a higher risk of it breaking/not upgrading down the road.</p>
+<h4>2. They were hard to understand (even when I wrote it)</h4>
+<p>At different points in my career, I really wanted to be a developer who used a &quot;sophisticated/cool&quot; language. At one point, that meant <a href="https://clojure.org">Clojure</a>. During the pandemic, I put a concerted effort into learning <a href="https://rust-lang.org">Rust</a>. Partly, this was due me wanting to learn &quot;The Next Big Thing&quot; in hopes of improving my job prospects.  It was also due to my inability to distinguish between technological sophistication vs technological liability.</p>
+<p>In practical terms, that meant <code>cd</code>'ing onto a project one weekend, and immediately being overwhelmed by Clojure's lispy syntax <code>(((())))</code> all over the place. Even if I managed to match parenthesis correctly, I'd be met with some gnarly JVM stack-traces once the code compiled. It meant trying to refactor a function using Rust, and immediately trying to remember how to create a lifetime specifier, or their weird lifetime ellision rules. There's usually a cargo feature I would need to learn. This all leads to what some studies call a <a href="https://arxiv.org/pdf/2611.31217">lower sense of ownership of software</a>, and its a strong predictor in how likely someone will continue using their software just seven days after they create it.</p>
+<p>That isn't to say those languages don't have their advantages, but it's important to understand they come with their own set of disadvantages too.</p>
+<h4>3. The problem it solved wasn't painful enough</h4>
+<p>Truth be told, many of my original repos on Github were either academic projects, or weird artsy ones. I don't regret doing them, but a byproduct of those projects is not thinking about practicality as a day-one requirement. Most of the SaaS you see out there has one thing implicit in making it: its saving someone time/money/preventing something bad from happening. The moment I tried making those apps, I was met with a grim reality shortly after: the project I had in mind was too labor intensive for what it was going to solve.</p>
+<h4>4. It was trying to prove something to someone else</h4>
+<p>This one is a bit harder to address. I've absolutely spun up projects because I thought proving x-y-z would impress a recruiter or hiring manager at some hot job.</p>
+<p>This isn't necessarily a bad thing, but there's lots of trade-offs that frequently come with doing this. Whatever the latest tech that recruiters have been told to look for is, understand that it will constantly change. Constantly trying to keep up with the latest cool-new-tech can let you keep your finger on the pulse, but it can lead to burnout, too.</p>
+</section>
+<h4 id="how-to-ensure-your-current-saas-isnt-another-misfit-toy">How to ensure your current SaaS isn't Another Misfit Toy <a class="anchor" href="#how-to-ensure-your-current-saas-isnt-another-misfit-toy" aria-hidden="true">🔗</a></h4>
+<p>So how can you (or your agent(s)) avoid making more misfit toys?</p>
+<section class="listicle"><h4>1. Simplify your supply chain, or at least understand it</h4>
+<p>Before you find that shiny-new-JS-library-with-the-cool-thing, inspect it's <code>package.json</code> on Github. Figure out how many transitive deps are going to be pulled into that new-rust-project-you've-been-meaning-to-try. Or ask your agent to. Either way, make sure you know how many parts are involved, and who's responsible. If lots and lots of people are responsible, that isn't necessarily bad, but understand that there will be a diffusion-of-responsibility if/when it all breaks.</p>
+<p>Other ways of simplifying your stack involve not changing dependencies at all, but keep them contained. Create an OCI-compatible image with all your deps on it, and use that as your dev environment. I'm still wrapping my head around <a href="https://containers.dev/">dev containers</a>/<a href="https://devpod.sh/">dev pods</a>, but I'm impressed by their ability to speed up the creation of dev environments.</p>
+<p>Probably, many of you aren't too concerned about this, because AI-coding tools can fix loads of this stuff much faster. My experience with these tools thus far is, they don't read that &quot;deeply&quot; into the supply chain unless they're instructed too, and I'm guessing you'll burn lots of tokens in getting them to do so. So preventing this from happening will save you either headache, or your token budget.</p>
+<h4>2. Use tech you can easily understand (without degrading anything)</h4>
+<p>When choosing tech, remarks like &quot;X isn't cool, but it delivers&quot; or &quot;Y isn't pretty, but it gets the job done&quot; point to something important. When devs start describing tech like its a used Chevy, that's a good bet to keep it. It's not <code>&lt;sophisticated-tool&gt;</code> that you should choose.  More often, it's the <code>&lt;tool-you-recognize-as-not-pretty-but-still-effective&gt;</code> that you should keep using. Avoid that new tech upvoted on Hackernews, and stick with the one you <em>actually know</em>, and can easily read it after not looking at the codebase for a few months.</p>
+<h4>3. Keep asking yourself how much this app will improve your life</h4>
+<p>I'd argue this one is less for the vibe-coding &quot;casual&quot; developer, and more for the &quot;traditional&quot;, I-learned-to-code-before-2025 developer. Ask yourself how much better your life/work will be with this tool. And as you go through the project, keep asking it. If the answer starts looking like &quot;no&quot;, then go ahead, ship it off to misfit island.</p>
+<h4>4. Only prove things to yourself</h4>
+<p>I don't want to sound like I'm demonizing recruiters, but understand their criteria are a moving target. Proving you know React sounds great, until the company decided they're going with Angular/Vue instead. Showing you know AWS is a useful cert, but remember that there's companies using GCP.</p>
+<p>The one person who's interests you know best are, well, you. So go ahead and prove things, but make sure those things are things your genuinely interested in. Otherwise, your spending your time proving something to someone who may very well change their mind. And honestly, one of the most underrated motivators for projection completion is your own curiosity.</p>
+</section>
+]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>crystal</category>
+      <category>lucky</category>
+      <category>rails</category>
+      <category>ruby</category>
+      <category>web</category>
+      <category>software</category>
+      <category>general</category>
+    </item>
     <item>
       <title>Mixing instances of parent and child in Crystal</title>
-      <link>http://127.0.0.1:3000/blog/crystal_oo_types/</link>
-      <guid>http://127.0.0.1:3000/blog/crystal_oo_types/</guid>
+      <link>http://127.0.0.1:3001/blog/crystal_oo_types/</link>
+      <guid>http://127.0.0.1:3001/blog/crystal_oo_types/</guid>
       <description>A strange error message from the Crystal compiler.</description>
       <content:encoded><![CDATA[<p>I've been getting into <a href="https://crystal-lang.org">Crystal</a> lately.  Its syntax is a near-copy of <a href="https://ruby-lang.org/">Ruby's</a>, but its type system and compile-time checks are extremely strong.  It compiles using <a href="https://llvm.org/">LLVM</a>, like <a href="http://rust-lang.org">Rust</a> does, which results in really fast binaries.</p>
 <p>While the language is fairly readable, its error-messages aren't always clear. I was working on something like this today:</p>
