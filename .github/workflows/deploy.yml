@@ -32,6 +32,6 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Build and Deploy
-        uses: hahwul/hwaro@main
+        uses: hahwul/hwaro@14e1742d46289f42a5ca2b9d5f3070161b4505ee # 1.2.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

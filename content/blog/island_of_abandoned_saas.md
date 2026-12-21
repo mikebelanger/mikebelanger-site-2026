@@ -1,5 +1,5 @@
 +++
-title = "On the Island of Misfit (toy) SaaS Projects"
+title = "On the Island of Misfit Toy SaaS Projects"
 date = "2026-12-20"
 tags = ["web", "software", "llm"]
 categories = ["general"]
@@ -15,14 +15,20 @@ Most of the projects I start, I abandon. Very few of the projects I've made are 
 
 Of course, everyone wants to shoot for abandoning *nothing*, and finding a home for everything. Much like the misfit toys in [Rankin and Bass's Christmas special](https://www.youtube.com/watch?v=lXhArlbBQ2k), trying to find a "home" for a misfit toy (your SaaS) is well-intentioned. But ensuring every single SaaS attempt has a "home" is unrealistic. I'd argue that abandoning a certain amount of one's own work is a natural part of the creative process. Preventing the creation of any misfits can lead to either analysis paralysis or not making anything at all.
 
-Why am I reminded of these abandoned projects? Because everyone is now vibe-coding their own SaaS, and at a much higher pace than I did, learning when and how to in the pre-ChatGPT days. While [many are concerned with the security implications of doing it this way](https://soladipupo.substack.com/p/the-vibe-coding-graveyard-what-happens#:~:text=Six%20to%20twelve,appears%20to%20work.), other studies indicate a high risk of abandonment. [This one suggests only 3.4% of vibe-coded apps are being used after 1 year, but doesn't disclose how they determine if a project is considered "abandoned"](https://shipsquad.ai/blog/vibe-coding-graveyard). [Another study](https://www.xda-developers.com/most-of-flathubs-ai-generated-apps-were-abandoned-within-months-study-finds/?via=dailydev) has a stricter criterion for abandoned projects, but it's perhaps too strict, and marks a project as abandoned if there's no major updates after just 3 months.
+Why am I reminded of these abandoned projects? Because everyone is now vibe-coding their own SaaS, at a much higher pace than I did when I was learning in the pre-ChatGPT days.
 
-I can't help but think these studies are rooted in a more general, anti-AI zeitgeist. LLMs disrupted the traditional "moat" of SaaS, along with the professionals who built them. It's only natural that there will be some pushback against this disruption. Personally, I think LLMs have leveled the playing field for SaaS creation, and along with that, could facilitate a move away from bigger cloud providers and let's say, "Big SaaS". Admittedly, I have some bias here - I'm very concerned about the increasing concentration of our society into a handful of cloud providers, and within that, a small number of SaaS providers. Anything that can put "regular" users back in the driver's seat is a move in the right direction.
+While [many are concerned with the security implications of doing it this way](https://soladipupo.substack.com/p/the-vibe-coding-graveyard-what-happens#:~:text=Six%20to%20twelve,appears%20to%20work.), other studies point to a high risk of abandonment.
 
-With all that said, here are some things I've done to fill my hard-drive full of misfit toys: 
+[This one suggests only 3.4% of vibe-coded apps are being used after 1 year, but doesn't disclose how they determine if a project is considered "abandoned"](https://shipsquad.ai/blog/vibe-coding-graveyard).
+
+[Another study](https://www.xda-developers.com/most-of-flathubs-ai-generated-apps-were-abandoned-within-months-study-finds/?via=dailydev) has a stricter criterion for abandoned projects, but it's perhaps too strict, and marks a project as abandoned if there's no major updates after just 3 months.
+
+I can't help but think these studies are rooted in a more general, anti-AI zeitgeist. LLMs disrupted the traditional "moat" of SaaS, along with the professionals who built them. It's only natural that there will be some pushback against this disruption. Personally, I think LLMs have leveled the playing field for SaaS creation, and along with that, could facilitate a move away from bigger cloud providers and let's say, "Big SaaS". Admittedly, I have some bias here - I'm very concerned about the increasing concentration of our society into a handful of cloud providers, and within that, a small number of SaaS providers. Anything that puts "regular" users back in the driver's seat, including the freedom to build small tools for themselves, is a move in the right direction.
+
+With all that said, here's why my hard drive ("island") becomes full of "misfit toys": 
 
 {% listicle() %}
-#### 1. They rely on a vast, yet highly specific supply-chain
+#### 1. They rely on a vast, yet fragile supply chain
 
 ![Node modules](/img/node-modules.jpg)
 ![Python dependencies](/img/python_environment.webp)
@@ -53,19 +59,19 @@ This isn't necessarily a bad thing, but there's lots of trade-offs that frequent
 
 #### How to ensure your current SaaS isn't Another Misfit Toy
 
-So how can you (or your agent(s)) avoid making more misfit toys?
+So how can you (or your AI agent(s)) avoid making more misfit toys?
 
 {% listicle() %}
 
 #### 1. Simplify your supply chain, or at least understand it
 
-Before you find that shiny-new-JS-library-with-the-cool-thing, inspect its `package.json` on GitHub. Figure out how many transitive deps are going to be pulled into that new-rust-project-you've-been-meaning-to-try. Or ask your agent to. Either way, make sure you know how many parts are involved, and who's responsible. If lots and lots of people are responsible, that isn't necessarily bad, but understand that there will be a diffusion-of-responsibility if/when it all breaks.
+Before you find that shiny-new-JS-library-with-the-cool-thing, inspect its `package.json` on GitHub. Figure out how many transitive deps are going to be pulled into that new-rust-project-you've-been-meaning-to-try. Or ask your agent to. Either way, make sure you know how many parts are involved, and who's responsible. If lots and lots of people are responsible, that isn't necessarily bad, but understand that there will be a diffusion of responsibility (nobody feels in charge) if/when it all breaks.
 
-Other ways of simplifying your stack involve not changing dependencies at all, but keep them contained. Create an OCI-compatible image with all your deps on it, and use that as your dev environment. I'm still wrapping my head around [dev containers](https://containers.dev/)/[dev pods](https://devpod.sh/), but I'm impressed by their ability to speed up the creation of dev environments.
+Other ways of simplifying your stack involve not changing dependencies at all, but keep them contained. Create an OCI-compatible image with all your deps on it, and use that as your dev environment. I'm still wrapping my head around [dev containers](https://containers.dev/)/[dev pods](https://devpod.sh/), but I'm impressed by their ability to speed up the creation of dev environments as well.
 
 Probably, many of you aren't too concerned about this, because AI-coding tools can fix loads of this stuff much faster. My experience with these tools thus far is, they don't read that "deeply" into the supply chain unless they're instructed to, and I'm guessing you'll burn lots of tokens in getting them to do so. So preventing this from happening will save you either a headache or your token budget.
 
-#### 2. Use tech you can easily understand (without degrading anything)
+#### 2. Use tech you can easily understand
 
 When choosing tech, remarks like "X isn't cool, but it delivers" or "Y isn't pretty, but it gets the job done" point to something important. When devs start describing tech like it's a used Chevy, that's a good bet to keep it. It's not `<sophisticated-tool>` that you should choose.  More often, it's the `<tool-you-recognize-as-not-pretty-but-still-effective>` that you should keep using. Avoid that new tech upvoted on Hacker News, and stick with the one you *actually know*, and can easily read it after not looking at the codebase for a few months.
 
@@ -79,3 +85,5 @@ I don't want to sound like I'm demonizing recruiters, but understand their crite
 
 The one person whose interests you know best is, well, you. So go ahead and prove things, but make sure those things are things you're genuinely interested in. Otherwise, you're spending your time proving something to someone who may very well change their mind. And honestly, one of the most underrated motivators for project completion is your own curiosity.
 {% end %}
+
+Anyways, I hope either you, or your agent considers the above when making your next idea. Let's all hope 2027 continues to create new toys, and hopefully, abandon very few!
