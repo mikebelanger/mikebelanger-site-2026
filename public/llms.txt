@@ -11,6 +11,6 @@
 
 - [Mixing instances of parent and child in Crystal](http://127.0.0.1:3001/blog/crystal_oo_types/): A strange error message from the Crystal compiler.
 - [Quadlets: A Developer's Perspective](http://127.0.0.1:3001/blog/ini_quadlets_dev/): A Quick Overview of Using Podman Quadlets For Web Development
-- [On the Island of Misfit (toy) SaaS Projects](http://127.0.0.1:3001/blog/island_of_abandonned_saas/): With everyone writing SaaS now, I thought I'd share tips for keeping SaaS alive
+- [On the Island of Misfit (toy) SaaS Projects](http://127.0.0.1:3001/blog/island_of_abandoned_saas/): With everyone writing SaaS now, I thought I'd share tips for keeping SaaS alive
 - [Why Podman?](http://127.0.0.1:3001/blog/why_podman/): My experiences with using Podman
 

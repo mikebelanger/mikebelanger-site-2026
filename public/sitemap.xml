@@ -19,7 +19,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://127.0.0.1:3001/blog/island_of_abandonned_saas/</loc>
+    <loc>http://127.0.0.1:3001/blog/island_of_abandoned_saas/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -65,22 +65,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://127.0.0.1:3001/tags/lucky/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://127.0.0.1:3001/tags/rails/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://127.0.0.1:3001/tags/ruby/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>http://127.0.0.1:3001/tags/software/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://127.0.0.1:3001/tags/llm/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
