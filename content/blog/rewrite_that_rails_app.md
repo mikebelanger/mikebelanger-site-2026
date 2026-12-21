@@ -8,7 +8,7 @@ description = "Is it time to rewrite that Rails app?"
 draft = true
 +++
 
-Most of the conventional wisdom around rewrite vs all the alternatives came down to simple economics: the time to rewrite an entire application was more expensive than the alternatives: refactoring, optimizing, or even just running the application on a more powerful server. 
+Most of the conventional wisdom around rewrite vs all the alternatives came down to simple economics: the developer-hours required for rewriting an app was way more expensive then just improving it bit-by-bit. Refactoring, optimizing, or even just running the application on a more powerful server were way more cheap. 
 
 But most of that conventional wisdom came around before LLM-coding.
 

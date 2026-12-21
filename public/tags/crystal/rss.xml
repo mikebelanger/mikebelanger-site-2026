@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Home - Tags: crystal</title>
-    <link>http://127.0.0.1:3000/tags/crystal/</link>
+    <link>http://127.0.0.1:3001/tags/crystal/</link>
     <description>Site and blog of Mike Belanger</description>
-    <atom:link href="http://127.0.0.1:3000/tags/crystal/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://127.0.0.1:3001/tags/crystal/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mixing instances of parent and child in Crystal</title>
-      <link>http://127.0.0.1:3000/blog/crystal_oo_types/</link>
-      <guid>http://127.0.0.1:3000/blog/crystal_oo_types/</guid>
+      <link>http://127.0.0.1:3001/blog/crystal_oo_types/</link>
+      <guid>http://127.0.0.1:3001/blog/crystal_oo_types/</guid>
       <description>A strange error message from the Crystal compiler.</description>
       <content:encoded><![CDATA[<p>I've been getting into <a href="https://crystal-lang.org">Crystal</a> lately.  Its syntax is a near-copy of <a href="https://ruby-lang.org/">Ruby's</a>, but its type system and compile-time checks are extremely strong.  It compiles using <a href="https://llvm.org/">LLVM</a>, like <a href="http://rust-lang.org">Rust</a> does, which results in really fast binaries.</p>
 <p>While the language is fairly readable, its error-messages aren't always clear. I was working on something like this today:</p>
